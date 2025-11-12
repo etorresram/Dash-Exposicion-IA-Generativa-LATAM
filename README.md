@@ -1,1 +1,1 @@
-# Dash-Exposici-n-IA-Generativa-LATAM
+# Dash-Exposicion-IA-Generativa-LATAM
